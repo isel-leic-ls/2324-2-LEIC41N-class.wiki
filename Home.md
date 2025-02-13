@@ -4,5 +4,4 @@
 ## Laboratório de Software, 2024/2025
 * Turma da Noite
 
-***
-###### LS, 2024/2025
+
