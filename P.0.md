@@ -67,4 +67,8 @@ git checkout <branch_name>
 ```
 
 
-Merge
+> **Incorporates changes from the named commits into the current branch**
+```shell
+git merge <branch_name>
+```
+
