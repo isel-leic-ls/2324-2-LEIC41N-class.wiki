@@ -6,7 +6,6 @@ Turma da Noite
 <br>
 * **Nome do curso:**  Licenciatura em Engenharia Informática e de Computadores
 * **LS**: Laboratório de Software
-* **Professor da disciplina:** Filipe Freitas | [filipe.freitas@isel.pt](mailto:filipe.freitas@isel.pt) | F.0.20
 
 
 
