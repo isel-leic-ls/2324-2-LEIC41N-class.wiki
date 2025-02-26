@@ -6,6 +6,7 @@ Turma da Noite
 <br>
 * **Nome do curso:**  Licenciatura em Engenharia Informática e de Computadores
 * **LS**: Laboratório de Software
+* **Turma**: [LEIC41N]
 
 
 
