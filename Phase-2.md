@@ -17,7 +17,7 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
 * [Zoom](https://videoconf-colibri.zoom.us/j/92461337661?pwd=jH1YVayYOW9Qtpl48mJ54yyCbVyA7U.1)
 
 ### Notas Próxima aula
-* Ficha de aferição
+* Ficha de aferição (em sala, individual com variante, com consulta, sem chatgpt)
 
 * Intro á fase 3
 
