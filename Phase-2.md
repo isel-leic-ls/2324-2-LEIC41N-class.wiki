@@ -29,7 +29,6 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
    1. Ver status code de club com id que não existe
    1. Formatos JSON
    1. Códigos de erro HTTP
-   
 1. Código:
    1. Estrutura de packages por dominio
    1. acesso a dados ("use")
