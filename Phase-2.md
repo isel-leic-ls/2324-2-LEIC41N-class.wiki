@@ -17,11 +17,12 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
 * [Zoom](https://videoconf-colibri.zoom.us/j/92461337661?pwd=jH1YVayYOW9Qtpl48mJ54yyCbVyA7U.1)
 
 ### Notas Próximas aulas
+
+![](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/blob/5838abb3f83b55f0e1c4cd4ceb89305f5c73a471/images/aulas.png)
+
 * Ficha de aferição (em sala, individual com variante, com consulta, sem chatgpt)
 
 * Intro á fase 3
-
-![](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/blob/5838abb3f83b55f0e1c4cd4ceb89305f5c73a471/images/aulas.png)
 
 ### Checklist de validação da Fase 2.
 1. Demo:
