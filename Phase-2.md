@@ -21,15 +21,18 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
 
 * Intro á fase 3
 
-### Checklist de validação
+### Checklist de validação da Fase 2.
 1. Demo:
-   1. GetClubs - OK
-   1. PAGINAÇÇÃO: OK
-   1. GetClub - OK
+   1. GetClubs
+   1. Paginação
+   1. GetClub
    1. Ver status code de club com id que não existe
+   1. Formatos JSON
+   1. Códigos de erro HTTP
+   
 1. Código:
    1. Estrutura de packages por dominio
-   1. acesso a dados
+   1. acesso a dados ("use")
    1. Injeção
    1. Repetição de código
    1. Tratamento de erros
@@ -37,8 +40,7 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
 1. Capacidades
    1. Uso de entidades de dominio
    1. Uso de DTO
-
-
 1. Segurança
    1. Token:  Com token para modificações
 
+nota: Não é uma checklist exaustiva. 
