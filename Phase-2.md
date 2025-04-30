@@ -27,7 +27,6 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
    1. PAGINAÇÇÃO: OK
    1. GetClub - OK
    1. Ver status code de club com id que não existe
-
 1. Código:
    1. Estrutura de packages por dominio
    1. acesso a dados
@@ -35,6 +34,10 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
    1. Repetição de código
    1. Tratamento de erros
    1. Testes
+1. Capacidades
+   1. Uso de entidades de dominio
+   1. Uso de DTO
+
 
 1. Segurança
    1. Token:  Com token para modificações
