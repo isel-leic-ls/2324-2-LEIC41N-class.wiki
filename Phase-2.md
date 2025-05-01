@@ -46,3 +46,10 @@ Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/
    1. Token:  Com token para modificações
 
 nota: Não é uma checklist exaustiva. 
+
+
+***
+
+### Considerações gerais após Demo
+
+
