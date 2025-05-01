@@ -49,5 +49,16 @@ nota: Não é uma checklist exaustiva.
 ***
 
 ### Considerações gerais após Demo
+1. Devolver Json em caso de erros
+2. Devolver 404 em caso de not found
+3. Implementar a paginação
+4. Rever as Path variables baseado nos domínios e hierarquias
+5. Remover todos os erros no build por linha de comando
+6. Gerir conexões á BD
+7. Gerir devidamente os erros de datas inválidas
+8. Inputs quando vão no Body deverão ter formato Json
+9. Corrigir todos os erros de Lint
+10. Implementar vistas únicas com as navegações do enunciado
+11. Todas as operações de create deverão devolver pelo menos o id e em formato json
 
 
