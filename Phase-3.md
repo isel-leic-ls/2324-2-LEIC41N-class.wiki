@@ -24,7 +24,7 @@
 * 3 variantes de enunciado.
 * Cada elemento do grupo seleciona uma variante
 * Regra, grupo de numero de aluno menor variante 1, numero seguinte ...
-* Enunciados: TBD [](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/tree/main/docs)
+* Enunciados: [Enunciados](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/tree/main/docs)
 
 ***
 ## Referencias Fase 3
