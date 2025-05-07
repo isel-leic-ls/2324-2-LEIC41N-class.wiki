@@ -1,49 +1,34 @@
 <img src="https://www.isel.pt/sites/default/files/NoPath%20-%20Copy%402x_0.png" width="75" height="50">
 
-<br>
-
-[Fase 3 - Enunciado](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-3)
-
-Notas para fase 2: [Notas](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/blob/5f7517481d7cd1f13d1da6f0e6dc798c94612be3/images/notas_fase2.pdf)
-
 ***
 
-## 30/04/2025 Sumário
+## 07/05/2025 Sumário
 
-### Checklist Demo
-* [Checklist](https://github.com/isel-leic-ls/2425-2-common/wiki/Demonstration)
+1. Teste 1,5h
+2. Pausa (20:30h)
+3. Introdução a fase 3
+4. Demo Grupo 6
+5. Livre /Apoio
+6. Próxima aula será remoto - Revisão código fase 2.
 
-### Zoom Meeting
-* [Zoom](https://videoconf-colibri.zoom.us/j/92461337661?pwd=jH1YVayYOW9Qtpl48mJ54yyCbVyA7U.1)
+<br>
 
-## Notas Próximas aulas
+***
+## Referencias Teste
 
-* Ficha de aferição (em sala, individual com variante, com consulta, sem chatgpt)
+* Duração 1,5h
+* 2 perguntas teóricas e uma prática
+* Perguntas teóricas sem consulta
+* Exercício prático poderão usar os mesmos meios como se do trabalho se tratasse.
+* Não esquecer colocar as TAGs
+* 3 variantes de enunciado.
+* Cada elemento do grupo seleciona uma variante
+* Regra, grupo de numero de aluno menor variante 1, numero seguinte ...
+* Enunciados: [.](https://github.com/isel-leic-ls/2324-2-LEIC41N-class/tree/main/docs)
 
-* Intro á fase 3
-
-## Checklist de validação da Fase 2.
-1. Demo:
-   1. GetClubs
-   1. Paginação
-   1. GetClub
-   1. Ver status code de club com id que não existe
-   1. Formatos JSON
-   1. Códigos de erro HTTP
-1. Código:
-   1. Estrutura de packages por dominio
-   1. acesso a dados ("use")
-   1. Injeção
-   1. Repetição de código
-   1. Tratamento de erros
-   1. Testes
-1. Capacidades
-   1. Uso de entidades de dominio
-   1. Uso de DTO
-1. Segurança
-   1. Token:  Com token para modificações
-
-nota: Não é uma checklist exaustiva. 
+***
+## Referencias Fase 3
+* [Fase 3 - Enunciado](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-3)
 
 
 ***
