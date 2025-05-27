@@ -61,6 +61,7 @@ service-ls-2425-2-leic41n-g00
 ```shell
 docker.io/fstn75/img-ls-2425-2-leic41n-g00:latest
 ```
-
-
+```shell
+https://img-ls-2425-2-leic41n-g00.onrender.com
+```
 `
