@@ -7,6 +7,8 @@
 1. Notas sobre a Ficha de avaliação
 2. Phase 4 - Resumo
 3. Phase 4 - Deploy no Render
+4. Entrega do trabalho:
+>  entrega final do projeto passou para dia 15 de Junho, não temos aulas na última semana, mas mantemos 3 semanas para cada etapa
 <br>
 
 ***
