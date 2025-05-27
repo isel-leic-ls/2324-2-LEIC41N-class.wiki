@@ -9,6 +9,14 @@
 3. Phase 4 - Deploy no Render
 4. Entrega do trabalho:
 >  Entrega final do projeto passou para dia 15 de Junho, não temos aulas na última semana, mas mantemos 3 semanas para cada etapa
+
+> Refactoring code
+
+> Report
+
+> 1.0.0 tag 
+
+
 <br>
 
 ***
