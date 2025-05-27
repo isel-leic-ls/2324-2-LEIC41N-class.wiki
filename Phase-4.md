@@ -37,9 +37,6 @@
 
 `
 db-ls-2425-2-LEIC41N-G00
-`
-
-`
 docker build -t fstn75/img-ls-2425-2-leic41n-g00 .
+docker push fstn75/img-ls-2425-2-leic41n-g00
 `
-
