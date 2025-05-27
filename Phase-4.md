@@ -5,7 +5,8 @@
 ## 28/05/2025 Sumário
 
 1. Notas sobre a Ficha de avaliação
-2. Phase 4
+2. Phase 4 - Resumo
+3. Phase 4 - Deploy no Render
 <br>
 
 ***
@@ -26,3 +27,6 @@
 * Single Page Application
    * Produce views to create a new player (Sign Up) and to obtain the player's token (Login).
    * The received token should be stored until the player closes the browser window/tab or explicitly executes logout.
+
+***
+## 3. Phase 4 - Deploy no Render
