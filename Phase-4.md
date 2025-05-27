@@ -6,8 +6,9 @@
 
 1. Notas sobre a Ficha de avaliação
 2. Phase 4 - Resumo
-3. Phase 4 - Deploy no Render
-4. Entrega do trabalho:
+3. Phase 4 - Noções Docker
+4. Phase 4 - Deploy no Render
+5. Entrega do trabalho:
 >  Entrega final do projeto passou para dia 15 de Junho, não temos aulas na última semana, mas mantemos 3 semanas para cada etapa
 
 > Refactoring code
@@ -39,7 +40,13 @@
    * The received token should be stored until the player closes the browser window/tab or explicitly executes logout.
 
 ***
-## 3. Phase 4 - Deploy no Render
+## 4. Phase 4 - Conceitos Docker
+* Visualização (HW / SO / Sistema Virtualização / VM / Docker)
+* Imagens e Containers
+* Dockerfile / Build / Push
+
+***
+## 4. Phase 4 - Deploy no Render
 * [Render Checklist](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-4#hosting-on-render)
 * Cábulas para o dry-run:
 
