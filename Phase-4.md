@@ -45,7 +45,7 @@
 * Imagens e Containers
 * Dockerfile / Build / Push
 * Comandos:
-> build
+> build | push | pull | run | ps | stop | images | 
 > push
 > run
 > ps
