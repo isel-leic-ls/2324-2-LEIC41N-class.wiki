@@ -44,6 +44,11 @@
 * Visualização (HW / SO / Sistema Virtualização / VM / Docker)
 * Imagens e Containers
 * Dockerfile / Build / Push
+* Comandos:
+> build
+> push
+> run
+> ps
 
 ***
 ## 4. Phase 4 - Deploy no Render
