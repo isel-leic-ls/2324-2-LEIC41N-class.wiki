@@ -12,11 +12,17 @@
 ## 1. Notas sobre a Ficha de avaliação
 
 * Avaliações: [Avaliações](https://2425moodle.isel.pt/pluginfile.php/1282307/mod_resource/content/1/Fichas-LEIC41d-LEIC43D%20-%20Pauta.pdf)
-
 * Breves Comentários:
    * Uso de DTO
    * Sobre de JDBC
 
 ***
-## 2. Phase 4
+## 2. Phase 4 - Resumo
 
+* [Enunciado](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-4)
+* Operações adicionais:
+   * Update the create player operation, to receive a password
+   * Create a new operation that receives the player name and password, and returns the player token and id
+* Single Page Application
+   * Produce views to create a new player (Sign Up) and to obtain the player's token (Login).
+   * The received token should be stored until the player closes the browser window/tab or explicitly executes logout.
