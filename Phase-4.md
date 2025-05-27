@@ -78,7 +78,7 @@ https://img-ls-2425-2-leic41n-g00.onrender.com
 ```
 
 ```shell
-docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URL="postgresql://db_ls_2425_2_n_g00_user:Y0YJXsh22Cv3kJ18dBi0XSOctDV1CgWP@dpg-d0r2gr1r0fns73avp0og-a.frankfurt-postgres.render.com/db_ls_2425_2_n_g00" fstn75/img-ls-2425-2-leic41n-g00:latest
+docker run -d -p 9000:9000 --env JDBC_DATABASE_URL="postgresql://db_ls_2425_2_n_g00_user:Y0YJXsh22Cv3kJ18dBi0XSOctDV1CgWP@dpg-d0r2gr1r0fns73avp0og-a.frankfurt-postgres.render.com/db_ls_2425_2_n_g00" fstn75/img-ls-2425-2-leic41n-g00:latest
 ```
 
 `
