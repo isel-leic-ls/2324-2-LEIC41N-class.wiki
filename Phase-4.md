@@ -30,3 +30,4 @@
 
 ***
 ## 3. Phase 4 - Deploy no Render
+* [Render Checklist](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-4#hosting-on-render)
