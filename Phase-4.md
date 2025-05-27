@@ -8,7 +8,7 @@
 2. Phase 4 - Resumo
 3. Phase 4 - Deploy no Render
 4. Entrega do trabalho:
->  entrega final do projeto passou para dia 15 de Junho, não temos aulas na última semana, mas mantemos 3 semanas para cada etapa
+>  Entrega final do projeto passou para dia 15 de Junho, não temos aulas na última semana, mas mantemos 3 semanas para cada etapa
 <br>
 
 ***
@@ -34,5 +34,6 @@
 ## 3. Phase 4 - Deploy no Render
 * [Render Checklist](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-4#hosting-on-render)
 * Cábulas para o dry-run:
+
 `docker build -t fstn75/img-ls-2425-2-LEIC41N-G00 .`
 
