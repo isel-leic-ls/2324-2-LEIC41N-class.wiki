@@ -35,11 +35,19 @@
 * [Render Checklist](https://github.com/isel-leic-ls/2425-2-common/wiki/Phase-4#hosting-on-render)
 * Cábulas para o dry-run:
 
-`
+```shell
 db-ls-2425-2-LEIC41N-G00
+```
 
+```shell
 docker build -t fstn75/img-ls-2425-2-leic41n-g00 .
+```
 
+```shell
 docker push fstn75/img-ls-2425-2-leic41n-g00
+```
+
+
+
 
 `
