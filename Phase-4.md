@@ -50,7 +50,9 @@ docker push fstn75/img-ls-2425-2-leic41n-g00
 ```shell
 service-ls-2425-2-leic41n-g00
 ```
-
+```shell
+docker.io/fstn75/img-ls-2425-2-leic41n-g00
+```
 
 
 `
