@@ -5,7 +5,7 @@
 ## 28/05/2025 Sumário
 
 1. Notas sobre a Ficha de avaliação
-2. Coment
+2. Phase 4
 
 <br>
 
@@ -14,7 +14,10 @@
 
 * Avaliações: [Avaliações](https://2425moodle.isel.pt/pluginfile.php/1282307/mod_resource/content/1/Fichas-LEIC41d-LEIC43D%20-%20Pauta.pdf)
 
-* Comentários:
- * d *
+* Breves Comentários:
+   * Uso de DTO
+   * Sobre de JDBC
 
 ***
+## 1. Phase 4
+
